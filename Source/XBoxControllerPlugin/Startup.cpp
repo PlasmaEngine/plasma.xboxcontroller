@@ -37,11 +37,15 @@ PL_BEGIN_SUBSYSTEM_DECLARATION(InputDevices, InputDeviceXBox360)
 
   ON_HIGHLEVELSYSTEMS_STARTUP
   {
-    plInputDeviceXBox360* pDevice = plInputDeviceXBox360::GetDevice();
-    if(plControllerInput::GetDevice() == nullptr)
+    // The engine reads Xbox pads itself (GameInput with an XInput fallback). A second device would write the same
+    // controller slots, so this one only runs on platforms where the engine has none.
+    if (plControllerInput::GetDevice() != nullptr)
     {
-      plControllerInput::SetDevice(pDevice);
+      plLog::Info("plasma.xboxcontroller is deprecated: the engine's controller device is used instead.");
+      return;
     }
+
+    plControllerInput::SetDevice(plInputDeviceXBox360::GetDevice());
   }
  
   ON_HIGHLEVELSYSTEMS_SHUTDOWN

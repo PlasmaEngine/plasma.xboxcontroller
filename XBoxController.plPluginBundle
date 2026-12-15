@@ -8,14 +8,14 @@ PluginInfo
 	// Drawn for the package - the bundle carried no artwork.
 	string %Icon{"XBoxControllerIcon.png"}
 	string %Banner{"XBoxControllerBanner.png"}
-	string %MinEngineVersion{"0.13.0"}
-	string %MaxEngineVersion{"0.13.0"}
-	string %Description{"Adds support for input via the XBox controller."}
+	string %MinEngineVersion{"0.14.0"}
+	string %MaxEngineVersion{"0.14.0"}
+	string %Description{"Deprecated: Xbox controllers are handled by the engine."}
 	string %EditorPlugins{}
 	string %EditorEnginePlugins{}
 	string %RuntimePlugins{"plXBoxControllerPlugin"}
 	string %PackageDependencies{}
 	string %RequiredPlugins{}
 	string %ExclusiveFeatures{}
-	string %EnabledInTemplates{"General2D", "General3D"}
+	string %EnabledInTemplates{}
 }
