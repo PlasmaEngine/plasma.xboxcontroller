@@ -8,8 +8,8 @@ PluginInfo
 	// Drawn for the package - the bundle carried no artwork.
 	string %Icon{"XBoxControllerIcon.png"}
 	string %Banner{"XBoxControllerBanner.png"}
-	string %MinEngineVersion{"0.14.1"}
-	string %MaxEngineVersion{"0.14.1"}
+	string %MinEngineVersion{"0.14.5"}
+	string %MaxEngineVersion{"0.14.5"}
 	string %Description{"Deprecated: Xbox controllers are handled by the engine."}
 	string %EditorPlugins{}
 	string %EditorEnginePlugins{}
